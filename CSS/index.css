@@ -1,0 +1,22 @@
+.hero img{
+    width:100%;
+}
+.card-img img{
+    height:300px;
+    width:200px;
+}
+.maincard{
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 20px;
+}
+.card-content{
+    background-color: rgb(197, 167, 226);
+    padding: 20px;
+    justify-items: center;
+}
+.cards{
+    justify-items: center;
+    border:1px solid black;
+}

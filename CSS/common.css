@@ -1,0 +1,23 @@
+ .navbar{
+            background-color: rgb(191, 115, 209);
+            list-style:none;
+            display:flex;
+            justify-content:space-around;
+            /* margin:20px; */
+            padding:20px;
+        }
+a{
+    text-decoration: none;
+}
+*{
+    /* star(*)---->root */
+      /* background-color: rgb(226, 205, 245); */
+      margin:0;
+      padding:0;
+    }
+.navbar a{
+     color:rgb(53, 4, 94);
+     font-size: 20px;
+     font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+     font-weight: 800;
+}
